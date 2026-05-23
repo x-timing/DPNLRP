@@ -1,0 +1,4 @@
+bash DP_Baseline/scripts/run_enron_diagnostics.sh
+
+
+python -m DEPN_Experiment.main --model_dir /data2/shared/xst/code/DPNLRP/modelscope_cache/Qwen/Qwen2.5-0.5B

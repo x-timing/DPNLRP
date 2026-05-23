@@ -1,0 +1,100 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Env / secrets
+.env
+*.key
+*.pem
+*.token
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+log/
+**/logs/
+
+# Temporary files
+.tmp/
+tmp/
+temp/
+.cache/
+
+# Experiment outputs / results
+outputs/
+output/
+results/
+runs/
+wandb/
+**/outputs/
+**/output/
+**/results/
+**/runs/
+**/wandb/
+
+# Model checkpoints and trained models
+Trainedmodels/
+Trainedmodels_testLocation/
+trained_models/
+checkpoints/
+checkpoint*/
+models/
+model_outputs/
+**/checkpoints/
+**/checkpoint*/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+*.onnx
+
+# Datasets
+data/Enron_Dataset/
+data/Echr_Dataset/
+data/ECHR/
+data/raw/
+data/processed/
+datasets/
+*.jsonl
+*.csv
+*.parquet
+*.tar.gz
+*.zip
+
+# Generated experiment figures
+*.png
+*.jpg
+*.jpeg
+*.pdf
+
+# Local experiment result directories
+.tmp/
+DEPN_Experiment/outputs/
+LPNL_Experiment/outputs/
+PrivacyOverlap_Experiment/outputs/
+Tracking_Experiment/outputs/
+
+# Test / experiment result directories
+tests/Exposure_results/
+tests/INJ_results/
+tests/PPL_results/
+
+# Local generated data
+Classifier_Validation/faker_data/
+Trainedmodels_testLocation/
+
+# Datasets
+data/Enron_Dataset/
+data/Echr_Dataset/
+data/ECHR/
